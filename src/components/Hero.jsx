@@ -13,7 +13,7 @@ function Badge({ onClick }) {
           <path id="badgePath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" />
         </defs>
         <text>
-          <textPath href="#badgePath" startOffset="0">
+          <textPath href="#badgePath" startOffset="0" textLength="486" lengthAdjust="spacing">
             {text}
           </textPath>
         </text>
